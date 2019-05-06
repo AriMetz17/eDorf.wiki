@@ -10,5 +10,5 @@
 There is a lot of code here that is not being used in your HTML files. If you are looking to have an advanced navigation menu, there are many tutorials that show you how to implement only the necessary code without needing to copy another page's CSS file using Developer Tools. Here is one example from W3 Schools that you can customize to your liking: _[How To - Dropdown Navbar](https://www.w3schools.com/howto/howto_css_dropdown_navbar.asp)_
 ## INDEX.HTML
 Great use of `<div>` classes!
-* Lines 11-40: This can be simplified if you edit your CSS code as mentioned above.
-* Lines 69-71: There seems to be an extra `<div>` element here.
+* **Lines 11-40**: This can be simplified if you edit your CSS code as mentioned above.
+* **Lines 69-71**: There seems to be an extra `<div>` element here.
